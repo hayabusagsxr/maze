@@ -13,8 +13,8 @@ Before starting, ensure you have installed:
 Clone the repository and navigate to the project folder:
 
 ```bash
-git clone (repository)
-cd (folder-name)
+git clone https://github.com/hayabusagsxr/maze.git
+cd maze
 ```
 
 Note: This project uses only Python's standard library. There are zero external dependencies.
